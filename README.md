@@ -7,6 +7,8 @@ your agent creates look good.
 
 Source: [github.com/virusxd521/rendra-mcp](https://github.com/virusxd521/rendra-mcp). Issues and ideas are welcome.
 
+Video walkthrough (2 min): [give Claude Code your own docs with rendra-mcp](https://youtu.be/Rl1M6intQUY).
+
 ## What you get
 
 **Tools**: actions the agent can take.
