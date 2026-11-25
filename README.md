@@ -1,5 +1,7 @@
 # rendra-mcp
 
+[![virusxd521/rendra-mcp MCP server](https://glama.ai/mcp/servers/virusxd521/rendra-mcp/badges/score.svg)](https://glama.ai/mcp/servers/virusxd521/rendra-mcp)
+
 A Model Context Protocol server for [Rendra](https://www.rendra.design). It lets
 Claude Desktop, Codex CLI, Cursor, Continue and any other MCP client read and
 write docs in your Rendra workspace. It also ships skills (prompts) so the docs
